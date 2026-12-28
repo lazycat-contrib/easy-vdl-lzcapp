@@ -1,5 +1,5 @@
 package: community.lazycat.app.easy-vdl
-version: 0.1.0
+version: 0.1.1
 name: Easy-VDL
 description: "统一视频下载平台"
 min_os_version: "1.5.0"
